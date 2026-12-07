@@ -1,0 +1,418 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Abu Huraira Homeopathic Clinic</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7f8;
+    color: #222;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #073b4c, #087f8c);
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    border-bottom: 5px solid #d4af37;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+header h2 {
+    font-size: 25px;
+    color: #ffe28a;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 17px;
+}
+
+nav {
+    background: #062f3a;
+    text-align: center;
+    padding: 14px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 45px 20px;
+    background: white;
+}
+
+.hero img {
+    width: 280px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 5px solid #087f8c;
+}
+
+.hero-text {
+    max-width: 500px;
+}
+
+.hero-text h2 {
+    color: #087f8c;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.btn {
+    display: inline-block;
+    background: #087f8c;
+    color: white;
+    padding: 12px 22px;
+    margin: 8px 5px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #064e5a;
+}
+
+.whatsapp {
+    background: #25d366;
+}
+
+.whatsapp:hover {
+    background: #128c4a;
+}
+
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+section h2 {
+    color: #087f8c;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.about {
+    background: #e5f4f2;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    width: 280px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #00000015;
+}
+
+.card h3 {
+    color: #087f8c;
+    margin-bottom: 10px;
+}
+
+.gallery {
+    background: white;
+}
+
+.gallery-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.gallery-grid img {
+    width: 280px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 3px solid #087f8c;
+}
+
+.upload-box {
+    background: #e5f4f2;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 600px;
+    margin: 25px auto;
+}
+
+.upload-box input {
+    margin-top: 15px;
+    max-width: 100%;
+}
+
+.contact {
+    background: #073b4c;
+    color: white;
+}
+
+.contact h2 {
+    color: #ffe28a;
+}
+
+.contact a {
+    color: #ffe28a;
+    text-decoration: none;
+}
+
+.contact p {
+    font-size: 18px;
+    margin: 10px;
+}
+
+footer {
+    background: #062f3a;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    header h2 {
+        font-size: 21px;
+    }
+
+    .hero img {
+        width: 90%;
+        height: auto;
+        max-height: 350px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Abu Huraira</h1>
+    <h2>Homeopathic Clinic</h2>
+    <p>Dr. Nasir Abbas</p>
+    <p>Your Health, Our Priority</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero" id="home">
+
+    <img src="images/doctor.jpg"
+         alt="Dr. Nasir Abbas"
+         onerror="this.style.display='none'">
+
+    <div class="hero-text">
+        <h2>Welcome to Our Clinic</h2>
+
+        <p>
+            Welcome to Abu Huraira Homeopathic Clinic.
+            Visit our clinic for consultation with
+            Dr. Nasir Abbas.
+        </p>
+
+        <p>
+            We welcome you with care, respect
+            and personal attention.
+        </p>
+
+        <a class="btn" href="#contact">Contact Us</a>
+
+        <a class="btn whatsapp"
+           href="https://wa.me/923207561526"
+           target="_blank">
+           WhatsApp
+        </a>
+    </div>
+</div>
+
+<section class="about" id="about">
+    <h2>About Our Clinic</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Our Clinic</h3>
+            <p>
+                Abu Huraira Homeopathic Clinic
+                is located near Chand Miraj Hall,
+                Okara.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Our Doctor</h3>
+            <p>Dr. Nasir Abbas</p>
+        </div>
+
+        <div class="card">
+            <h3>Our Location</h3>
+            <p>Okara, Near Chand Miraj Hall</p>
+        </div>
+    </div>
+</section>
+
+<section id="gallery" class="gallery">
+    <h2>Our Clinic Gallery</h2>
+
+    <p>Take a look at our clinic and pictures.</p>
+
+    <div class="gallery-grid" id="galleryGrid">
+        <img src="images/clinic1.jpg"
+             alt="Clinic Picture"
+             onerror="this.style.display='none'">
+
+        <img src="images/clinic2.jpg"
+             alt="Clinic Picture"
+             onerror="this.style.display='none'">
+    </div>
+
+    <div class="upload-box">
+        <h3>Add Your Pictures</h3>
+
+        <p>
+            Select pictures from your mobile
+            to preview them on this website.
+        </p>
+
+        <input type="file"
+               id="imageUpload"
+               accept="image/*"
+               multiple>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+
+    <p><strong>Dr. Nasir Abbas</strong></p>
+
+    <p>
+        Address: Okara, Near Chand Miraj Hall
+    </p>
+
+    <p>
+        Phone:
+        <a href="tel:03274927236">
+            0327-4927236
+        </a>
+    </p>
+
+    <p>
+        Phone:
+        <a href="tel:03104729895">
+            0310-4729895
+        </a>
+    </p>
+
+    <p>
+        WhatsApp:
+        <a href="https://wa.me/923207561526"
+           target="_blank">
+            0320-7561526
+        </a>
+    </p>
+
+    <a class="btn whatsapp"
+       href="https://wa.me/923207561526"
+       target="_blank">
+       Contact on WhatsApp
+    </a>
+
+    <a class="btn"
+       href="https://www.google.com/maps/search/?api=1&query=Chand+Miraj+Hall+Okara"
+       target="_blank">
+       Find Our Location
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 Abu Huraira Homeopathic Clinic</p>
+    <p>Designed with care</p>
+</footer>
+
+<script>
+const imageUpload = document.getElementById("imageUpload");
+const galleryGrid = document.getElementById("galleryGrid");
+
+imageUpload.addEventListener("change", function() {
+    const files = this.files;
+
+    for (let i = 0; i < files.length; i++) {
+        const file = files[i];
+
+        if (!file.type.startsWith("image/")) {
+            continue;
+        }
+
+        const imageURL = URL.createObjectURL(file);
+        const image = document.createElement("img");
+
+        image.src = imageURL;
+        image.alt = "Uploaded Clinic Picture";
+
+        galleryGrid.appendChild(image);
+    }
+});
+</script>
+
+</body>
+  </html>
+  
